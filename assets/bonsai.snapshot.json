@@ -4,9 +4,9 @@
   "account_id": 211657138,
   "range": {
     "from": "2025-01-01",
-    "to": "2026-12-14"
+    "to": "2026-12-20"
   },
-  "observed_on": "2026-12-14",
+  "observed_on": "2026-12-20",
   "collected_with": "gitbonsai 0.4.0",
   "language_colors": {
     "Java": "#b07219",
